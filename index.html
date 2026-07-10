@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShivangTech Solutions</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6fb;
+        }
+
+        /* Navigation */
+
+        nav{
+            background:white;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo{
+            font-size:38px;
+            font-weight:bold;
+        }
+
+        .logo span{
+            color:#1d5eff;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin:0 20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#222;
+            font-weight:bold;
+        }
+
+        .btn{
+            background:#1d5eff;
+            color:white;
+            padding:12px 28px;
+            border-radius:6px;
+            text-decoration:none;
+        }
+
+        /* Hero */
+
+        .hero{
+            min-height:500px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:60px 8%;
+            background:linear-gradient(rgba(220,235,255,.8),
+            rgba(220,235,255,.8)),
+            url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+            background-size:cover;
+        }
+
+        .hero-text{
+            width:50%;
+        }
+
+        .hero-text h1{
+            font-size:60px;
+            color:#00123d;
+            margin-bottom:20px;
+        }
+
+        .hero-text h2{
+            color:#1d5eff;
+            margin-bottom:25px;
+            font-size:40px;
+        }
+
+        .hero-text p{
+            font-size:22px;
+            color:#333;
+            line-height:1.7;
+            margin-bottom:35px;
+        }
+
+        .hero-btns a{
+            display:inline-block;
+            padding:15px 35px;
+            border-radius:6px;
+            text-decoration:none;
+            margin-right:15px;
+            font-weight:bold;
+        }
+
+        .primary{
+            background:#1d5eff;
+            color:white;
+        }
+
+        .secondary{
+            border:2px solid #1d5eff;
+            color:#1d5eff;
+        }
+
+        .hero-img img{
+            width:520px;
+        }
+
+        /* Services */
+
+        .services{
+            width:90%;
+            margin:-70px auto 50px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:35px;
+            text-align:center;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,.1);
+        }
+
+        .card img{
+            width:70px;
+            margin-bottom:20px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#111;
+        }
+
+        .card p{
+            color:#555;
+            line-height:1.6;
+        }
+
+        /* Banner */
+
+        .banner{
+            width:90%;
+            margin:40px auto;
+            background:#001a72;
+            color:white;
+            border-radius:10px;
+            padding:30px;
+            text-align:center;
+        }
+
+        .banner h1{
+            font-size:45px;
+            margin-bottom:15px;
+        }
+
+        .banner span{
+            color:#ffb400;
+        }
+
+        .banner p{
+            font-size:20px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            color:#666;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav>
+
+        <div class="logo">
+            Shivang<span>Tech</span>
+        </div>
+
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <a href="#" class="btn">GET STARTED</a>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>ShivangTech Solutions</h1>
+
+            <h2>Scalable | Secure | Reliable</h2>
+
+            <p>
+                We provide innovative Cloud and DevOps solutions
+                to accelerate your business growth.
+            </p>
+
+            <div class="hero-btns">
+
+                <a href="#" class="primary">OUR SERVICES</a>
+
+                <a href="#" class="secondary">LEARN MORE</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-img">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/8637/8637099.png">
+
+        </div>
+
+    </section>
+
+
+    <section class="services">
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4144/4144721.png">
+            <h3>Cloud Infrastructure</h3>
+            <p>Build and manage scalable cloud infrastructure.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+            <h3>DevOps Automation</h3>
+            <p>Automate processes and improve delivery speed.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png">
+            <h3>CI/CD Pipeline</h3>
+            <p>Implement robust CI/CD pipelines.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png">
+            <h3>Monitoring</h3>
+            <p>Monitor systems in real-time and stay ahead.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3064/3064155.png">
+            <h3>Security</h3>
+            <p>Secure your cloud environment with best practices.</p>
+        </div>
+
+    </section>
+
+
+    <div class="banner">
+
+        <h1>
+            Hosted on <span>AWS EC2</span> Instance 1
+        </h1>
+
+        <p>
+            High Availability | Performance | Reliability
+        </p>
+
+    </div>
+
+
+    <footer>
+
+        © 2026 ShivangTech Solutions. All Rights Reserved.
+
+    </footer>
+
+</body>
+</html>
